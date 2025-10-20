@@ -6,6 +6,9 @@ on:
     - '*'
     - '!badges'
 
+permissions:
+  contents: write
+
 jobs:
   build:
     name: Autograding
